@@ -1,1 +1,1 @@
-# Squero
+# SqueroOS
