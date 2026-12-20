@@ -1,0 +1,83 @@
+name: immich
+
+services:
+  immich-server:
+    container_name: immich_server
+    image: ghcr.io/immich-app/immich-server:release
+    volumes:
+      - /DATA/AppData/immich/library:/data
+      - /DATA/AppData/immich/cache:/cache
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      DB_DATABASE_NAME: immich
+      DB_PASSWORD: postgres
+      DB_USERNAME: postgres
+    ports:
+      - "2283:2283"
+    depends_on:
+      - redis
+      - database
+    restart: always
+    healthcheck:
+      disable: false
+
+  immich-machine-learning:
+    container_name: immich_machine_learning
+    image: ghcr.io/immich-app/immich-machine-learning:release
+    volumes:
+      - /DATA/AppData/immich/model-cache:/cache
+    environment:
+      DB_DATABASE_NAME: immich
+      DB_PASSWORD: postgres
+      DB_USERNAME: postgres
+    restart: always
+    healthcheck:
+      disable: false
+
+  redis:
+    container_name: immich_redis
+    image: docker.io/valkey/valkey:9@sha256:3add1a336a920ea54770a001ab6feb3da5fceea96a40373a3a2cd469b815f0b7
+    healthcheck:
+      test: redis-cli ping | grep -q PONG || exit 1
+    restart: always
+
+  database:
+    container_name: immich_postgres
+    image: ghcr.io/immich-app/postgres:19-vectorchord1.5.0
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_DB: immich
+      POSTGRES_INITDB_ARGS: "--data-checksums"
+    volumes:
+      - /DATA/AppData/immich/postgres:/var/lib/postgresql/data
+    shm_size: 128mb
+    restart: always
+    healthcheck:
+      disable: false
+
+x-casaos:
+  architectures:
+    - amd64
+    - arm64
+  main: immich-server
+  category: Media
+  icon: https://immich.app/img/immich-logo-stacked-dark.svg
+  port_map: "2283"
+  scheme: http
+  title:
+    en_US: Immich
+  tagline:
+    en_US: Self-hosted photo and video backup
+  description:
+    en_US: |
+      Immich is a self-hosted photo and video management solution with mobile
+      backup, face recognition, search and multi-user sharing.
+  tips:
+    before_install:
+      en_US: |
+        Change DB_PASSWORD before installing (letters and digits only) and use
+        the same value in immich-server, immich-machine-learning and database.
+        Keep 3-2-1 backups: Immich is under active development.
+  website: https://immich.app
+  repo: https://github.com/immich-app/immich

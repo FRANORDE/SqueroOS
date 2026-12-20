@@ -1,0 +1,77 @@
+[
+  {
+    "description": "Media Apps",
+    "font": "play-circle-outline",
+    "name": "Media"
+  },
+  {
+    "description": "Productivity Apps",
+    "font": "toolbox-outline",
+    "name": "Productivity"
+  },
+  {
+    "description": "Home Apps",
+    "font": "home-automation",
+    "name": "Home"
+  },
+  {
+    "description": "Networking Apps",
+    "font": "lan",
+    "name": "Networking"
+  },
+  {
+    "description": "AI Apps",
+    "font": "chat-processing-outline",
+    "name": "AI"
+  },
+  {
+    "description": "Finance Apps",
+    "font": "currency-usd",
+    "name": "Finance"
+  },
+  {
+    "description": "Social Apps",
+    "font": "account-box-outline",
+    "name": "Social"
+  },
+  {
+    "description": "Developer Apps",
+    "font": "code-greater-than-or-equal",
+    "name": "Developer"
+  },
+  {
+    "description": "Other Apps",
+    "font": "apps",
+    "name": "Others"
+  },
+  {
+    "description": "Communication Apps",
+    "font": "message-text-outline",
+    "name": "Communication"
+  },
+  {
+    "description": "Home Automation Apps",
+    "font": "home-automation",
+    "name": "Home Automation"
+  },
+  {
+    "description": "Network Apps",
+    "font": "lan",
+    "name": "Network"
+  },
+  {
+    "description": "Security Apps",
+    "font": "shield-lock-outline",
+    "name": "Security"
+  },
+  {
+    "description": "Storage Apps",
+    "font": "harddisk",
+    "name": "Storage"
+  },
+  {
+    "description": "Utilities Apps",
+    "font": "tools",
+    "name": "Utilities"
+  }
+]

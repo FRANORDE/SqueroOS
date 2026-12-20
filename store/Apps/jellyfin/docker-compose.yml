@@ -1,0 +1,38 @@
+name: jellyfin
+
+services:
+  jellyfin:
+    container_name: jellyfin
+    image: jellyfin/jellyfin:latest
+    ports:
+      - "8096:8096"
+    volumes:
+      - /DATA/AppData/jellyfin/config:/config
+      - /DATA/AppData/jellyfin/cache:/cache
+      - /DATA/Media:/media
+    restart: unless-stopped
+
+x-casaos:
+  architectures:
+    - amd64
+    - arm64
+  main: jellyfin
+  category: Media
+  icon: https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/branding/SVG/icon-transparent.svg
+  port_map: "8096"
+  scheme: http
+  title:
+    en_US: Jellyfin
+  tagline:
+    en_US: Free software media server
+  description:
+    en_US: |
+      Jellyfin is a free and open-source media server for streaming movies,
+      shows, music and photos to any device.
+  tips:
+    before_install:
+      en_US: |
+        Put your media in /DATA/Media (or change the volume mapping), then open
+        port 8096 to finish the setup wizard.
+  website: https://jellyfin.org
+  repo: https://github.com/jellyfin/jellyfin
