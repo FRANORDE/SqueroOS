@@ -1,1 +1,1 @@
-# SqueroOS
+# RectangleOS
