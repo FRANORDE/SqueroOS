@@ -57,6 +57,6 @@ Container images referenced by the store cards are distributed by their own
 projects under their own licenses; the cards only reference them by name.
 
 ZrinkOS is an independent project: it is not affiliated with any other project or
-business using a similar name, and is not endorsed by CasaOS, IceWhale Technology
-Limited or ReCasaOS. All product names and logos are trademarks of their respective
+business using a similar name, and is not endorsed by CasaOS, Shanghai IceWhale
+Technology Limited or ReCasaOS. All product names and logos are trademarks of their respective
 owners; app listings are unofficial and any listing is removed on request.
