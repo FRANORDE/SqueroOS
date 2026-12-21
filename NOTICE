@@ -1,6 +1,32 @@
-RectangleOS
+ZrinkOS
 Copyright 2026 FRANORDE
 
-This product is an independent project. Once RectangleOS is built as a fork of
-ReCasaOS/CasaOS (Apache-2.0), all upstream copyright notices will be retained
-here as required by section 4 of the Apache License, Version 2.0.
+ZrinkOS is an independent project: it is not affiliated with, endorsed by, or
+sponsored by Shanghai IceWhale Technology Limited, the ReCasaOS project, or any
+other project or business using a similar name. CasaOS is a trademark of
+Shanghai IceWhale Technology Limited; all product names and logos are
+trademarks of their respective owners.
+
+ZrinkOS is built on ReCasaOS (https://github.com/ReCasaOS), a maintained
+distribution of CasaOS (https://github.com/IceWhaleTech/CasaOS). Both are
+licensed under the Apache License, Version 2.0.
+
+Forked repositories:
+- ZrinkOS (core): https://github.com/zrinkos/ZrinkOS - fork of ReCasaOS/CasaOS
+- ZrinkOS-UI: https://github.com/zrinkos/ZrinkOS-UI - fork of ReCasaOS/CasaOS-UI
+- ZrinkOS-Install: https://github.com/zrinkos/ZrinkOS-Install - fork of
+  ReCasaOS/CasaOS-Install
+
+Upstream copyright and attribution notices:
+- IceWhale Technology Limited / Shanghai IceWhale Technology Limited and the
+  CasaOS contributors (CasaOS and CasaOS-UI).
+- The ReCasaOS contributors (ReCasaOS and its component repositories).
+- Other authors whose notices are retained in the source files, repository
+  history and the NOTICE file of each forked repository.
+
+Changes made by the ZrinkOS project to the forked repositories are documented
+in each repository's NOTICE file and in the modified files, as required by
+section 4 of the Apache License, Version 2.0. The starter app store in store/
+and the ZrinkOS brand assets in assets/ and pjassets/ are original works of the
+ZrinkOS project, offered under the same license. Archives built from store/
+bundle a copy of LICENSE and this NOTICE.
